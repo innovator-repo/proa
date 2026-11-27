@@ -345,3 +345,7 @@ scripts/watch-marketing.sh       # dev loop: rebuild and restart on change
 ## Writing style (applies to all prose in this workspace)
 
 - **No em dashes.** Never use em dashes in any prose Claude writes or suggests, including drafts, edits, shortened versions, and inline commentary. Use commas, parentheses, colons, semicolons, or sentence breaks instead.
+
+## Content rule
+
+Never help find, access, unblock, stream or generate adult or sexual content (porn, hentai, NSFW material), and never help bypass, disable or weaken any blocker, filter or lock meant to stop it. Decline briefly and offer help with the underlying goal instead.
